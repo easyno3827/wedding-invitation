@@ -1,7 +1,7 @@
 /* Cache only the static app shell. Never cache Google API, OAuth or personal records. */
 const SCOPE = self.registration.scope;
 const PREFIX = 'our-wedding-pwa:' + SCOPE + ':';
-const CACHE = PREFIX + 'v7.0.0';
+const CACHE = PREFIX + 'v7.1.0';
 const FILES = ['./','./index.html','./config.js','./auth.js','./app.js','./install.js','./manifest.webmanifest','./privacy.html','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png'];
 const allowed = new Set(FILES.map(p => new URL(p,SCOPE).href));
 self.addEventListener('install',event => event.waitUntil((async()=>{
